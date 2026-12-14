@@ -4,6 +4,12 @@ Public showcase for the Zyberlane concept recreation of Jesper Landberg's portfo
 
 **Live site:** https://jesper-landberg-website-zyberlane.vercel.app
 
+## Screenshots
+
+![The featured carousel on the home page](1-e_home_1470.png)
+
+![The credits card on a phone](2-L_card_390.png)
+
 ## What it is
 
 A WebGL portfolio rebuilt as a concept project. The site keeps the original build's markup, shaders, GSAP animation, MSDF type, KTX2 textures, models and media, so the motion matches the original rather than approximating it: the drag-and-scroll project carousel, the text reveals, the page transitions and the award counter.
